@@ -1,0 +1,5 @@
+user_id,candidate_number,history_length,candidate_video_id,candidate_date,candidate_time_ms,first_level_category,second_level_category,caption,temperature,predicted_click,actual_click,click_correct,predicted_long_view,actual_long_view,long_view_correct,model_response,error
+2,1,0,402334,20220408,1649386026829,摄影,主题摄影,被艾特看夕阳真的是一件超级幸福的事,0.0,1,1,True,1,1,True,"click: 1  
+long_view: 1",
+3,1,0,546459,20220408,1649405895115,影视综,电影,根据六魔女杀人劫车案改编，电影高度还原犯案情形#香港电影,0.0,1,1,True,0,1,False,"click: 1  
+long_view: 0",

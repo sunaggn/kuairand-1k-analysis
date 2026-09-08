@@ -1,0 +1,601 @@
+user_id,candidate_number,history_length,candidate_video_id,candidate_date,candidate_time_ms,first_level_category,second_level_category,caption,temperature,prediction_time_seconds,predicted_click,actual_click,click_correct,predicted_long_view,actual_long_view,long_view_correct,baseline_predicted_click,baseline_predicted_long_view,baseline_click_probability,baseline_long_view_probability,baseline_evidence_type,baseline_evidence_count,baseline_reason,model_response,error
+2,1,20,402334,20220408,1649386026829,摄影,主题摄影,被艾特看夕阳真的是一件超级幸福的事,0.0,17.094219766557217,1,1,True,1,1,True,1,1,0.7,0.5,overall_history,20,No previous video from the category '摄影' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has shown a pattern of clicking and achieving long views on emotionally engaging captions (Interaction 1: motivational sports content, Interaction 4: relatable and fun toy commentary, Interaction 7: romantic/psychological themes). The candidate's caption about shared happiness aligns with these preferences."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+3,1,20,546459,20220408,1649405895115,影视综,电影,根据六魔女杀人劫车案改编，电影高度还原犯案情形#香港电影,0.0,14.508070889860392,1,1,True,0,1,False,0,0,0.4,0.2,same_category,5,The candidate belongs to the category '影视综'. The user clicked 2 of 5 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with similar '影视综 / 电影' content before (Interaction 2, 12, 19). While they clicked on a movie-related video in Interaction 2, they did not achieve a long view there. Other '影视综' videos (e.g., Interaction 12, 16, 17) received no clicks, but the candidate's caption about a real-case adaptation may align with Interaction 2's click pattern. However, long views in this category are rare (only Interaction 19 achieved one)."",
+  ""evidence_history_indices"": [2, 12, 19]
+}",
+4,1,20,877427,20220408,1649407484249,美食,美食教程,切丝刀,0.0,23.85275001078844,1,0,False,1,0,False,1,1,0.7142857142857143,0.5714285714285714,same_category,7,The candidate belongs to the category '美食'. The user clicked 5 of 7 previous videos in the same category and long-viewed 4 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a consistent pattern of clicking and long-viewing food tutorial videos (e.g., Interaction 13, 17, 20) in the 美食 / 美食教程 category, even with brief captions. The candidate video's category aligns with their historical engagement, and similar content (e.g., Interaction 13: 绿豆吃法, Interaction 17: 自制凉皮) received both clicks and long views despite varying caption lengths."",
+  ""evidence_history_indices"": [13, 17, 20]
+}",
+5,1,20,681057,20220408,1649364630184,影视综,电影,如果跟我打只要3秒他就会跪在地上求我别 S   #动作电影  #影视推荐 #硬汉  @我要上热门(O1907752910)  @快手热点(O40300129),0.0,12.296933189034462,1,1,True,0,1,False,1,0,0.7857142857142857,0.2857142857142857,same_category,14,The candidate belongs to the category '影视综'. The user clicked 11 of 14 previous videos in the same category and long-viewed 4 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on '影视综 / 电影' videos (e.g., Interactions 4, 5, 7, 10, 15, 19) but frequently does not achieve long views for similar content (e.g., Interactions 1, 7, 12, 18). The candidate video's caption about an action movie with a 'hard guy' aligns with previous movie clicks but lacks the narrative depth or emotional engagement seen in long-viewed videos (e.g., Interaction 9's dramatic plot)."",
+  ""evidence_history_indices"": [1, 4, 7, 10, 12, 18]
+}",
+6,1,20,56469,20220408,1649371592289,喜剧,UNKNOWN,没菜的时候怎么做？ 你看懂了吗？,0.0,24.448066849261522,1,0,False,0,0,True,1,0,0.55,0.4,overall_history,20,No previous video from the category '喜剧' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on UNKNOWN categories with question-based captions (e.g., interaction 1 and 10), suggesting a likelihood of clicking. However, similar captions (interaction 10) did not result in long views, indicating uncertainty about long-view engagement."",
+  ""evidence_history_indices"": [1, 4, 10]
+}",
+7,1,20,210625,20220408,1649350735689,颜值,颜值随拍,七七自己不嫌弃自己！ #好惨一女的 #可爱,0.0,17.17634679749608,0,1,False,0,1,False,0,0,0.45,0.3,overall_history,20,No previous video from the category '颜值' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not previously interacted with the '颜值' category and has shown inconsistent engagement with similar casual/personal content (e.g., interaction 1: music caption with click=1 but long_view=0). The candidate's caption (#好惨一女的 #可爱) lacks clear thematic alignment with the user's historically clicked categories (music, games,综艺) and contains potentially neutral/negative hashtags (#好惨一女的) that may deter clicks. Evidence from interactions 1, 4, and 7 shows the user clicks on music content but does not consistently long-view it, suggesting limited engagement with non-core entertainment categories."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+11,1,20,710426,20220408,1649421510229,情感,情绪分享,没人会等你，大富大贵靠自己。,0.0,22.887749306857586,1,1,True,1,1,True,1,1,0.75,0.55,overall_history,20,No previous video from the category '情感' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos with motivational or informative captions (e.g., Interaction 12: caption about proverbs, which shares thematic similarity with the candidate's message). They also long-viewed car-related content (Interactions 6-8) and三农 topics (Interaction 17), suggesting engagement with practical or thought-provoking content. The candidate's caption aligns with the user's prior long-view behavior in similar contexts."",
+  ""evidence_history_indices"": [6, 7, 8, 12, 17]
+}",
+14,1,20,2010083,20220408,1649414001772,时政资讯,国际时政,俄乌局势迎来反转，4月8日凌晨俄乌最新情况，多国发声支持俄罗斯,0.0,12.077492289245129,1,1,True,1,1,True,1,1,0.65,0.65,overall_history,20,No previous video from the category '时政资讯' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has consistently clicked and long-viewed videos in similar categories (e.g., military/international news in interactions 9, 12, 15, 18) and民生资讯/social events (interactions 2, 3, 8, 11, 16). The candidate video's focus on international politics aligns with their engagement patterns in military and social news categories, where they have shown strong interest."",
+  ""evidence_history_indices"": [9, 12, 15, 18, 2, 3, 8, 11, 16]
+}",
+15,1,20,39004,20220408,1649348315897,运动,球类运动,欧文没吃饭确实是累啊，希望这斋月能尽快过去吧 #欧文 #篮网 #用篮球表达心情,0.0,13.1726467423141,0,0,True,0,0,True,1,0,0.55,0.35,overall_history,20,No previous video from the category '运动' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated interest in sports-related content (category: 运动 / 球类运动) based on their interaction history. Previous clicks occurred primarily in categories like comedy, fashion, and pet-related content, while interactions with sports-related categories (e.g., Interaction 10: 汽车 / 玩车) resulted in clicks without long views. The caption’s focus on a basketball player’s personal situation (斋月) lacks the humor or lifestyle appeal that previously drove engagement."",
+  ""evidence_history_indices"": [10, 1, 4]
+}",
+16,1,20,213456,20220408,1649374113804,喜剧,UNKNOWN,小狗才不是贬义词 小狗的爱永远真诚而热烈    🤣🤣   #传递快乐 #狗狗 #可爱,0.0,18.176975805312395,1,0,False,0,0,True,0,0,0.3333333333333333,0.3333333333333333,same_category,3,The candidate belongs to the category '喜剧'. The user clicked 1 of 3 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on similar comedy content (Interaction 5, 17) but not always achieved long views (Interaction 17). The candidate's caption about dogs aligns with a previous pet-related video (Interaction 2) where the user clicked but did not long view, suggesting a pattern of engagement without deep viewing for light-hearted or animal-related content."",
+  ""evidence_history_indices"": [2, 5, 17]
+}",
+18,1,20,1081292,20220408,1649404296390,汽车,汽车日常,#大运380潍柴国四 #潍柴发动机380马力 #国四潍柴380,0.0,13.751453649252653,1,1,True,0,0,True,1,0,0.5,0.25,same_category,4,The candidate belongs to the category '汽车'. The user clicked 2 of 4 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on car-related videos (Interaction 13: 汽车/用车, Interaction 20: 汽车/汽车日常) but only long-viewed one (Interaction 13). The candidate video's technical caption (#潍柴发动机380马力) resembles Interaction 20's product-focused content, which resulted in a click but no long view."",
+  ""evidence_history_indices"": [13, 20]
+}",
+19,1,20,846755,20220408,1649394347693,宠物,宠物日常记录,有些  人还不如它….乖乖等我回来买鸡腿🍗,0.0,9.94656053930521,0,0,True,0,0,True,0,0,0.3,0.15,overall_history,20,No previous video from the category '宠物' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown interest in the 宠物 category (no prior interactions with this category), and their previous clicks were primarily on 自拍/颜值 content with emotional/personal captions. The candidate's caption about a pet waiting for chicken legs does not align with the user's historical preferences for emotional or personal content (e.g., Interaction 3, 6, 12). Additionally, similar non-自拍/颜值 categories like 音乐 (Interaction 2) and 颜值 (Interaction 5) also failed to generate clicks."",
+  ""evidence_history_indices"": [2, 3, 5]
+}",
+21,1,20,740562,20220408,1649374362277,运动,钓鱼,还可以钓到鳝鱼,0.0,8.058490436524153,0,0,True,0,1,False,0,0,0.1,0.05,overall_history,20,No previous video from the category '运动' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no interest in videos across multiple categories (e.g., 三农/田园生活 in Interaction 1, 舞蹈/休闲舞蹈 in Interaction 4, and 喜剧/UNKNOWN in Interaction 7), with all these interactions resulting in click=0 and long_view=0. The candidate video's category (运动/钓鱼) is unrelated to the few categories where the user showed minimal engagement (e.g., 舞蹈, 喜剧, 民生资讯). No historical evidence suggests the user would click or watch the video long enough."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+22,1,20,55673,20220408,1649402296153,美食,美食教程,不用揉面，只要搅一搅就能做好吃的#发面葱饼 #快手美食家  @快手热点(O40300129),0.0,5.919752720743418,0,0,True,0,0,True,0,0,0.0,0.0,same_category,2,The candidate belongs to the category '美食'. The user clicked 0 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no interest in videos within the '美食' category (interactions 12, 16) and similar categories, with all previous interactions resulting in 0 clicks and 0 long views. The candidate video's caption about a food recipe aligns with categories the user has previously ignored, and no prior engagement patterns suggest a change in behavior."",
+  ""evidence_history_indices"": [12, 16]
+}",
+26,1,20,1272584,20220408,1649346894364,美妆,丽人,2022新年发色推荐 喜欢双击收藏哦❤️每天分享潮流发型发色 #2022春季潮流趋势 #流行发色 #神仙发色,0.0,10.11707367375493,1,0,False,0,0,True,0,0,0.25,0.0,same_category,4,The candidate belongs to the category '美妆'. The user clicked 1 of 4 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has previously clicked on beauty-related videos (Interaction 12) but never achieved a long view for any video. The candidate video's category (美妆/丽人) aligns with their only prior click in the beauty category, suggesting a potential click but no long view due to consistent lack of long-view history."",
+  ""evidence_history_indices"": [12]
+}",
+31,1,20,290340,20220408,1649386741913,房产家居,家居生活,#农用鸡粪铲鸡屎铲猪粪铲养殖工具清粪铲刮粪铲粪铲子清洁铲 轻便高效耐用，铲的爽利，不崩口，畜牧养殖专用。 #家居好物大赏,0.0,10.872485719621181,0,0,True,0,0,True,0,0,0.4,0.25,overall_history,20,No previous video from the category '房产家居' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated interest in the 房产家居 category, and previous interactions with unrelated categories (e.g., 摄影, 奇人异象) show inconsistent engagement patterns (click=1 but long_view=0). The candidate's product-focused caption lacks the entertainment or social commentary elements that previously drove long views (e.g., Interaction 1, 4, 11)."",
+  ""evidence_history_indices"": [1, 4, 7, 11]
+}",
+36,1,20,2022985,20220408,1649369326205,美食,美食吃播,#妈呀太香了 #牛骨髓 #感谢快手官大大每次热门推送,0.0,11.336442701518536,0,1,False,0,1,False,0,0,0.42857142857142855,0.42857142857142855,same_category,7,The candidate belongs to the category '美食'. The user clicked 3 of 7 previous videos in the same category and long-viewed 3 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has inconsistent engagement with 美食 / 美食吃播 videos (e.g., Interaction 4: click=1, long_view=1; Interaction 18: click=0, long_view=0). While the candidate's caption includes #妈呀太香了 (similar to successful 美食 videos like Interaction 9), the user also failed to click on other 美食 videos with similar structures (Interaction 18). No strong pattern indicates a click or long view."",
+  ""evidence_history_indices"": [4, 9, 18]
+}",
+39,1,20,610785,20220408,1649355286615,奇人异象,UNKNOWN,地球之外真的有高等文明吗？ #中国天眼 #外星信号 #高级文明,0.0,15.147683836519718,0,0,True,0,0,True,1,0,0.55,0.45,overall_history,20,No previous video from the category '奇人异象' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not clicked on videos in the 'UNKNOWN' subcategory (e.g., Interaction 7, 14, 15) and shows no prior interest in speculative or sci-fi topics. While they clicked on scientific content (Interaction 8), the candidate's focus on extraterrestrial life differs from their previous engagement with historical, emotional, or practical topics (Interactions 1, 4, 5)."",
+  ""evidence_history_indices"": [7, 8, 14]
+}",
+41,1,20,542508,20220408,1649395639451,影视综,电视剧,1、 小孩被人贩子拐卖，父母心情急迫追查到农村，结果看哭了 #我在快手追好剧 #快手娱乐星熠计划第七期,0.0,8.010328501462936,0,1,False,0,1,False,1,1,0.8,0.75,overall_history,20,No previous video from the category '影视综' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not clicked on short drama (短剧) content before (Interactions 9, 10), and the candidate video's emotional kidnapping theme differs from their preferred comedy, craft, and daily life content. They also failed to long-view similar short drama videos (Interactions 9, 10, 12, 18)."",
+  ""evidence_history_indices"": [9, 10, 12, 18]
+}",
+43,1,20,2205667,20220410,1649572603071,民生资讯,社会事件,车祸后的深情一幕，情侣相拥而泣，并彼此安慰对方，“庆幸我们都很幸运”。 #爱情,0.0,10.71522768214345,0,1,False,0,0,True,0,0,0.0,0.0,same_category,3,The candidate belongs to the category '民生资讯'. The user clicked 0 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has previously interacted with民生资讯 / 社会事件 videos (Interactions 15 and 20) with captions about social events and legal issues, resulting in 0 clicks and 0 long views. This pattern suggests a lack of engagement with similar content in the same category."",
+  ""evidence_history_indices"": [15, 20]
+}",
+44,1,20,615743,20220411,1649605501388,影视综,电视剧,抛开别的不说，罗蛮蛮对兄弟是真好！#关中匪事  #快手娱乐星熠计划第七期  #快手放映厅@快手剧综创作者(O1815060251),0.0,8.507844403386116,0,0,True,0,0,True,0,0,0.1111111111111111,0.1111111111111111,same_category,9,The candidate belongs to the category '影视综'. The user clicked 1 of 9 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown 0 clicks and 0 long views for similar 影视综/电视剧 content (Interactions 2, 7, 10, 11, 13, 18) despite repeated exposure to电视剧-related captions. The only prior long_view=1 in this category (Interaction 5) was for a distinct show (#我在快手追好剧), suggesting category-specific engagement patterns rather than general interest in电视剧."",
+  ""evidence_history_indices"": [2, 7, 18]
+}",
+45,1,20,2961595,20220410,1649553815377,颜值,颜值随拍,老公说第九张好好看,0.0,7.22253704816103,0,1,False,0,1,False,0,0,0.0,0.0,same_category,3,The candidate belongs to the category '颜值'. The user clicked 0 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no interest in 颜值-related content (Interactions 2, 8, 9) with 0 clicks and long views. The only previous clicks (Interactions 4, 10-12) occurred in 喜剧 and 运动 categories, not 颜值. The caption's casual tone aligns with previous unclicked 颜值 videos (Interaction 2: '最美小护士', Interaction 8: '变装') that also failed to generate engagement."",
+  ""evidence_history_indices"": [2, 8, 9]
+}",
+46,1,20,73277,20220408,1649350554170,影视综,电影,竹竿 ，你什么时候学会这么粗鲁啊，对女孩子要温柔一点。 #香港经典电影 #经典港片,0.0,16.545435588806868,1,0,False,1,0,False,1,1,0.6666666666666666,0.6666666666666666,same_category,3,The candidate belongs to the category '影视综'. The user clicked 2 of 3 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos in the 影视综 / 电影 category (Interaction 1 and 15). The caption mentions a Hong Kong classic movie, aligning with their previous engagement with classic film content. Interaction 1 involved a similar category and caption theme, resulting in a long view, suggesting a pattern of interest in classic movie clips."",
+  ""evidence_history_indices"": [1, 15]
+}",
+47,1,20,423748,20220408,1649392576832,自拍,UNKNOWN,保山火车站 #保山火车站 #即将开通的保山火车站 #大瑞铁路,0.0,6.82899571582675,0,0,True,0,0,True,0,0,0.0,0.0,same_category,2,The candidate belongs to the category '自拍'. The user clicked 0 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) with videos in the '自拍' category, including previous interactions with similar UNKNOWN subcategories (Interactions 4, 7, 20). The caption's focus on infrastructure ('保山火车站', '大瑞铁路') differs from the emotionally/personally themed content (e.g., Interaction 5's '最美的笑容' or Interaction 13's '心酸') that previously generated engagement."",
+  ""evidence_history_indices"": [4, 7, 20]
+}",
+52,1,20,1349632,20220408,1649373777945,军事,军事冲突,别以为俄罗斯真的怂了。那是因为你肤浅了 #热门用快影 #集结吧光合创作者 #快影达人 @快手粉条(O40300047) @快手热点(O40300129) @快手光合作者助手(O40300118),0.0,12.490255989134312,1,0,False,0,0,True,1,0,0.5,0.0,same_category,4,The candidate belongs to the category '军事'. The user clicked 2 of 4 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with military-related content (Interactions 1, 6, 14, 15) but only clicked on one (Interaction 15) without achieving a long view. The candidate video's category (军事/军事冲突) matches previous military conflict videos (Interactions 6, 14) which received no clicks, but also matches Interaction 15 (military/defense) which received a click but no long view. This suggests the user may click on military content but not engage deeply."",
+  ""evidence_history_indices"": [6, 14, 15]
+}",
+53,1,20,180834,20220408,1649353787979,影视综,电影,新变种人：战斗力虽然不是很强，但是真的很帅#快手娱乐星熠计划第七期 #星熠萌新计划,0.0,8.871392533183098,1,1,True,1,1,True,1,1,1.0,1.0,same_category,3,The candidate belongs to the category '影视综'. The user clicked 3 of 3 previous videos in the same category and long-viewed 3 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views for 影视综 / 电影 videos (Interactions 1, 15, 19). The candidate video's category matches these successful interactions, and its caption includes hashtags (#快手娱乐星熠计划第七期) similar to those in Interaction 1 and 15, which were positively engaged with."",
+  ""evidence_history_indices"": [1, 15, 19]
+}",
+54,1,20,119912,20220408,1649380268140,影视综,电影,#怪兽大战 #好电影推荐,0.0,19.377705369144678,1,1,True,1,1,True,0,0,0.3333333333333333,0.3333333333333333,same_category,6,The candidate belongs to the category '影视综'. The user clicked 2 of 6 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has previously clicked and achieved long views on 影视综 content (Interaction 5: 影视综/UNKNOWN with movie-related caption, Interaction 19: 影视综/电视剧 with movie recommendation caption). The candidate video's category (影视综/电影) and caption (#好电影推荐) align with patterns that historically triggered engagement."",
+  ""evidence_history_indices"": [5, 19]
+}",
+55,1,20,1657632,20220408,1649409826382,自拍,UNKNOWN,“玫瑰带刺，你与玫瑰一样带着尖刺，只不过，玫瑰在院里疯长，而你在我心里根深蒂固。 #生日礼物,0.0,12.908876076340675,1,0,False,1,0,False,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '自拍'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a consistent history of clicking and achieving long views on self-portrait (自拍) videos, such as Interaction 10 (category: 自拍 / UNKNOWN, click=1, long_view=1). The candidate video's caption, while poetic, aligns with the user's engagement patterns on similar content. Previous interactions with self-portrait videos (e.g., Interaction 10) show a strong correlation with both clicks and long views."",
+  ""evidence_history_indices"": [10]
+}",
+56,1,20,892164,20220408,1649392632123,时尚,营销售卖,#进入店铺购买春装新品时尚休闲百搭简约时尚潮流前线您的最爱来了,0.0,8.009078904986382,0,0,True,0,0,True,0,0,0.25,0.2,overall_history,20,No previous video from the category '时尚' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not clicked or long-viewed any videos in the '时尚 / 营销售卖' category or with promotional captions (e.g., Interaction 6, 7, 9, 10). Previous clicks occurred mainly for emotional (Interaction 8, 12), comedic (Interaction 2, 4), or family-related (Interaction 2) content, not sales/merchandise promotions. The candidate video's caption focuses on commercial intent ('进入店铺购买'), which aligns with categories the user has historically ignored (e.g., Interaction 7: '房产家居 / UNKNOWN' with caption '蹲便凳' also got 0 clicks)."",
+  ""evidence_history_indices"": [6, 7, 9, 10]
+}",
+57,1,20,305308,20220408,1649393046641,亲子,孕产,一条毛巾拯救你的腹直肌分离，想要瘦肚子的姐妹们（25岁以上），报体重（关住才行，斯信优先回），拿针对性方法。 #瘦肚子  #产后腹直肌分离修复  #产后恢复,0.0,11.908739771693945,0,1,False,0,1,False,1,1,1.0,0.5,same_category,2,The candidate belongs to the category '亲子'. The user clicked 2 of 2 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of not clicking on videos in similar categories (e.g., interaction 12: 美食, interaction 14: 美妆, interaction 15: 旅游) and the candidate's niche focus on postpartum recovery may not align with their previous engagement patterns in the 亲子 category (e.g., interaction 19: 亲子/晒娃 had a click but no long view)."",
+  ""evidence_history_indices"": [12, 14, 15]
+}",
+58,1,20,1610387,20220409,1649477611312,颜值,颜值随拍,它都会自己往男人怀里钻 比我出息多了 #帅哥,0.0,17.436446260660887,1,0,False,1,0,False,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '颜值'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on videos in similar categories (e.g., Interaction 12: 颜值/颜值随拍 with caption about trends, and Interaction 17: 自拍/UNKNOWN with humorous caption). The candidate video's caption ('帅哥') aligns with the user's engagement patterns in self-presentation and casual content, where they previously achieved long views (e.g., Interaction 12 and 17)."",
+  ""evidence_history_indices"": [12, 17]
+}",
+59,1,20,374017,20220408,1649419412685,房产家居,UNKNOWN,#退役军人创业 #老徐楼梯 辽阳 鞍山 海城 楼梯楼板专业施工团队,0.0,5.367238763719797,0,0,True,0,0,True,0,0,0.0,0.0,same_category,1,The candidate belongs to the category '房产家居'. The user clicked 0 of 1 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown interest in the '房产家居' category (Interaction 13: similar category with 0 click/long view). Previous long views occurred only in '三农' (Interactions 1, 10) and '喜剧' (Interaction 4), which are unrelated to the candidate's category or caption content. The caption about construction services lacks engagement patterns seen in previous long-viewed videos."",
+  ""evidence_history_indices"": [1, 4, 13]
+}",
+60,1,20,990672,20220408,1649376428310,情感,情感关系,#集结吧光合创作者 #情感书语 #丈夫老婆 @快手创作者中心(O40300138),0.0,12.694193936884403,1,1,True,1,1,True,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '情感'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on videos in the 情感 category (Interaction 5) and videos with #集结吧光合创作者 (Interaction 18). The candidate video's caption includes #情感书语 and #丈夫老婆, aligning with the user's prior engagement with emotional relationship content. The user also consistently clicked on videos with similar creator tags (Interaction 18) and achieved long views in comparable scenarios (Interaction 5)."",
+  ""evidence_history_indices"": [5, 18]
+}",
+61,1,20,122978,20220408,1649395704986,时政资讯,UNKNOWN,限流可算解开了😂#央视新闻 #人民日报 #外交,0.0,23.584299199283123,1,1,True,0,1,False,1,1,0.75,0.65,overall_history,20,No previous video from the category '时政资讯' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on videos with official media hashtags (e.g., interaction 8 with #无罪辩护飞猪律师 and interaction 12 with #正能量), but long_view is inconsistent for similar content (e.g., interaction 3 and 19 where they clicked but did not long-view). The candidate video's caption includes #央视新闻 and #人民日报, which align with previous clicked videos, but the lack of clear engagement signals (like game-related terms or humor) may reduce long-view likelihood."",
+  ""evidence_history_indices"": [3, 8, 12, 19]
+}",
+65,1,20,3401560,20220408,1649391178748,游戏,UNKNOWN,新手玩家建议不要玩刻晴，但练起来还是可以的，你们觉得呢？ #薄樱初绽时 #原神 #刻晴,0.0,13.882137782871723,1,0,False,0,0,True,1,0,0.625,0.125,same_category,8,The candidate belongs to the category '游戏'. The user clicked 5 of 8 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on game-related videos (e.g., Interactions 3, 6, 10, 12, 18) and has interacted with content about '刻晴' (Interaction 12). However, long views are rare for game videos except for one instance (Interaction 12), and the candidate video's caption is a discussion rather than a detailed guide, which may not sustain long engagement."",
+  ""evidence_history_indices"": [3, 6, 10, 12, 18]
+}",
+66,1,20,673248,20220408,1649370461908,三农,农业与农民,#矮脚虎  #工程机械  #养殖,0.0,8.82108061760664,0,1,False,0,0,True,1,0,0.6,0.35,overall_history,20,No previous video from the category '三农' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown prior engagement with '三农' (agriculture) content, and their previous interactions with unrelated categories (e.g., Interaction 1: 明星娱乐, Interaction 4: 房产家居) resulted in no clicks or long views. The caption terms (#工程机械, #养殖) do not align with the user's demonstrated preferences for entertainment, fashion, or automotive content."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+67,1,20,768100,20220408,1649410882046,短剧,家庭短剧,特地赶了一千多公里来见男友，网上聊的一切都挺美好，可到现在我还不明白他为何拒绝……,0.0,22.884094774723053,1,1,True,1,0,False,0,0,0.4,0.25,overall_history,20,No previous video from the category '短剧' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has shown a pattern of clicking and achieving long views for emotionally engaging or relationship-themed content (e.g., Interaction 7: family-related drama, Interaction 11: romantic lines, Interaction 15: celebrity EQ discussion, Interaction 17: EXO-related emotional content). The candidate video's caption about a relationship conflict aligns with these patterns."",
+  ""evidence_history_indices"": [7, 11, 15, 17]
+}",
+68,1,20,1413516,20220408,1649387423744,影视综,电视剧,#秦时丽人明月心 #快手娱乐星熠计划第七期 @快手热点(O40300129) #原创影视解说,0.0,17.02043403312564,1,0,False,0,0,True,1,0,0.6666666666666666,0.3333333333333333,same_category,3,The candidate belongs to the category '影视综'. The user clicked 2 of 3 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with similar 影视综 categories (Interaction 1, 9) but only clicked on one (Interaction 9) without achieving a long view. The candidate's category matches previous 影视综 interactions where clicks occurred (Interaction 9) but long views did not, suggesting a higher likelihood of a click but not a long view."",
+  ""evidence_history_indices"": [1, 9]
+}",
+69,1,20,243567,20220408,1649371194921,健康,保健养生,喝#蒲公英 的禁忌你知道吗？#中医 #寻找快手科普达人 @快手健康(O40300179) @快手热点(O40300129),0.0,15.688678931444883,1,0,False,0,0,True,0,0,0.0,0.0,same_category,1,The candidate belongs to the category '健康'. The user clicked 0 of 1 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on health-related content (Interaction 5: 健身/UNKNOWN with click=1) and民生资讯/social event videos (Interactions 1, 4, 6 with click=1). However, they did not achieve long views in health-related interactions (Interaction 19: 健康/消费医疗 with long_view=0) or in some民生资讯 videos (Interaction 3: 影视综/电视剧 with long_view=0). This suggests they may engage with the health category (similar to 健身) but not necessarily watch it to completion."",
+  ""evidence_history_indices"": [1, 4, 5, 6, 19]
+}",
+70,1,20,727448,20220408,1649355149069,喜剧,喜剧段子,#红眼 #父子游戏 #搞笑视频 这声音，里面有多少的仇恨啊😧😧,0.0,14.743707433342934,1,1,True,1,1,True,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '喜剧'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing comedy videos (Interaction 10: 喜剧 / 喜剧段子 with caption about a classic Chinese功夫 joke, resulting in click=1 and long_view=1). The candidate video's caption includes emojis and hashtags (#红眼 #父子游戏 #搞笑视频), similar to the engaging style of Interaction 10, which correlates with long-view behavior. Additionally, the user has consistently long-viewed videos in game-related categories (e.g., Interaction 3, 5, 8, 11, 15, 19), suggesting a pattern of engagement with content that combines humor and dramatic elements."",
+  ""evidence_history_indices"": [10]
+}",
+71,1,20,902522,20220408,1649376811882,健康,看病治病,大姨妈刚走，一定要忍住……… #关爱女性健康  #涨知识  #健康,0.0,6.690664649009705,0,0,True,0,0,True,0,0,0.35,0.25,overall_history,20,No previous video from the category '健康' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated engagement with health-related content (e.g., interactions 5, 14, and 15 show no clicks for pregnancy/health topics). Previous clicks occurred for emotionally resonant captions (interaction 7), fashion (interaction 17), and social news (interaction 18), but the candidate's informative health caption lacks similar engagement triggers."",
+  ""evidence_history_indices"": [5, 14, 15]
+}",
+73,1,20,358279,20220408,1649357267889,喜剧,喜剧段子,没想到一场意外，居然激发了我的手工天赋！ #搞笑,0.0,7.465701315551996,0,0,True,0,0,True,0,0,0.0,0.0,same_category,2,The candidate belongs to the category '喜剧'. The user clicked 0 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no interest in Comedy/Comedy Sketch content, with interactions 2, 15, and 19 all resulting in 0 clicks and 0 long views for similar category videos. This pattern suggests a low likelihood of engagement with the candidate video despite its humorous caption."",
+  ""evidence_history_indices"": [2, 15, 19]
+}",
+74,1,20,436963,20220408,1649379107573,游戏,UNKNOWN,唉…听听玩家的心声吧…#荣耀萤火计划,0.0,10.574232261627913,1,1,True,0,1,False,1,0,0.7777777777777778,0.4444444444444444,same_category,9,The candidate belongs to the category '游戏'. The user clicked 7 of 9 previous videos in the same category and long-viewed 4 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on game-related videos (Interactions 3, 4, 8, 14, 15, 17, 20) but only long-viewed some of them (e.g., Interaction 3, 14, 17, 20). The candidate video's caption about 'listening to player voices' aligns with game content they've clicked on before, but lacks the specific strategy details (Interaction 3) or hero updates (Interaction 17) that previously prompted long views. The emotional tone ('唉') may not sustain engagement for a long view."",
+  ""evidence_history_indices"": [3, 4, 17]
+}",
+75,1,20,514548,20220408,1649363738852,高新数码,UNKNOWN,常年招电工，普工，电焊，喷漆，叉车 ①⑤⑦⑥②⑨⑤⑤⑧⑨⑦,0.0,6.1827319376170635,0,0,True,0,0,True,0,0,0.1,0.05,overall_history,20,No previous video from the category '高新数码' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) across all previous interactions, including categories like social events (Interactions 2,7,12), rural life (Interaction 4), and travel (Interaction 8). The candidate video's category (high-tech digital) and caption (job recruitment) are unrelated to the few categories where the user showed minimal engagement (e.g., dance in Interaction 9). No prior interaction history indicates interest in job postings or high-tech content."",
+  ""evidence_history_indices"": [2, 4, 7, 8, 12]
+}",
+78,1,20,775498,20220410,1649564934651,明星娱乐,娱乐八卦,#合影 #电影 #张艺谋  相差30多岁的夫妻！又一个像山口百惠的女人。,0.0,9.380050260573626,0,1,False,0,0,True,1,1,0.65,0.6,overall_history,20,No previous video from the category '明星娱乐' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has no prior interaction history with the '明星娱乐 / 娱乐八卦' category, and their engagement patterns show inconsistent clicks for unrelated categories (e.g., Interaction 3 and 4 in '民生资讯' both had 0 clicks). Additionally, the caption's focus on celebrity gossip lacks alignment with the user's previously engaged topics (health, social events, family relationships)."",
+  ""evidence_history_indices"": [3, 4, 8]
+}",
+79,1,20,17713,20220408,1649388026720,民生资讯,社会事件,国家卫健委：4月7日新增本土确诊病例1540例 本土无症状感染者22561例@我们视频紧急呼叫(O1572090539),0.0,11.63369769603014,0,0,True,0,0,True,1,0,0.5,0.25,same_category,4,The candidate belongs to the category '民生资讯'. The user clicked 2 of 4 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with similar '民生资讯 / 社会事件' videos (Interaction 5, 10, 15, 20) with mixed outcomes. However, videos with statistical health updates (Interaction 15, 20) and non-engaging captions resulted in 0 clicks and long_views. Interaction 10 shows a pattern where even a click did not lead to a long view for this category."",
+  ""evidence_history_indices"": [10, 15, 20]
+}",
+80,1,20,3128290,20220408,1649406463385,影视综,UNKNOWN,#持续关注持续精彩,0.0,8.6732979118824,1,0,False,0,0,True,1,0,0.6666666666666666,0.3333333333333333,same_category,3,The candidate belongs to the category '影视综'. The user clicked 2 of 3 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on 影视综 videos (Interactions 1, 9, 11), but only achieved long views in some cases (Interaction 9). The generic caption '#持续关注持续精彩' lacks specific hooks like character names or plot details, which may lead to a click but insufficient engagement for a long view, similar to Interaction 1 (影视综, click=1, long_view=0)."",
+  ""evidence_history_indices"": [1, 9, 11]
+}",
+81,1,20,304614,20220408,1649413481795,影视综,UNKNOWN,哈哈哈哈，感谢某人的灵感  #全世界最好的任嘉伦   #集合吧光合创作者   #创作灵感   @快手热点(O40300129) 流量啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊,0.0,22.467415615916252,1,0,False,1,0,False,1,1,0.5,0.5,same_category,2,The candidate belongs to the category '影视综'. The user clicked 1 of 2 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos in similar categories (e.g., Interaction 11: 影视综 / 电视剧 with a hashtag-driven caption) and has shown engagement with celebrity-related content (Interaction 3: 明星娱乐). The candidate's caption includes hashtags and a celebrity mention, aligning with patterns that previously led to clicks and long views."",
+  ""evidence_history_indices"": [3, 11]
+}",
+82,1,20,1197530,20220408,1649415830234,时尚,UNKNOWN,这丈母娘一看 都不是一般人%婚礼  #女儿出嫁,0.0,6.305721204727888,0,1,False,0,1,False,0,0,0.25,0.0,same_category,4,The candidate belongs to the category '时尚'. The user clicked 1 of 4 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (all clicks and long_views = 0) across 20 interactions, including previous fashion-related content (Interaction 1, 11, 13). The candidate video's caption about a sensitive wedding topic ('丈母娘') may not align with the user's preferences, as evidenced by their lack of engagement with other fashion/UNKNOWN content (Interaction 2, 12)."",
+  ""evidence_history_indices"": [1, 11, 12]
+}",
+83,1,20,2838,20220409,1649514665590,喜剧,UNKNOWN,当你有个社交悍匪姐妹 什么联系方式都能给你带来！ #女生 #海底捞 #自信,0.0,12.586249306797981,1,1,True,0,0,True,0,0,0.3333333333333333,0.0,same_category,3,The candidate belongs to the category '喜剧'. The user clicked 1 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user clicked on a comedy video (Interaction 18) with a similar category but different caption content, indicating a potential for a click. However, that interaction resulted in no long view, suggesting the user may not engage deeply with comedy content despite clicking."",
+  ""evidence_history_indices"": [18]
+}",
+84,1,20,2413780,20220408,1649379326119,生活,职业生活,#摩托车  #印刷包装  #印刷机 真没活儿呀，快饿死了，可怜可怜我吧😀嘿,0.0,13.976930767297745,0,1,False,0,1,False,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '生活'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown interest in videos related to work struggles or niche professional topics. Interactions 5 (car-related technical complaints with click=0), 7 (car-related question with click=0), and 16 (fashion caption with click=0) demonstrate a pattern of ignoring content with specific, problem-focused captions or unfamiliar categories. The candidate's caption about a printing worker's hardship aligns with these non-clicked interactions."",
+  ""evidence_history_indices"": [5, 7, 16]
+}",
+86,1,20,1340,20220411,1649684780380,亲子,晒娃,我为我妈举大旗！,0.0,10.231403276324272,0,1,False,0,0,True,1,0,0.5,0.45,overall_history,20,No previous video from the category '亲子' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated engagement with the '亲子' category in their history. They only clicked on videos in categories like 美食, 影视综, and 颜值, but not on 亲子 content. Additionally, interactions with unrelated categories like 颜值 (1), 时尚 (4), and 生活 (7) show patterns of no clicks or long views, suggesting lower likelihood for this candidate."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+90,1,20,811784,20220408,1649390167865,美食,美食日常,红烧黄鳝 #新农人计划2022 #快手美食家,0.0,26.981517128646374,1,0,False,1,0,False,1,1,0.65,0.55,overall_history,20,No previous video from the category '美食' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on food-related content (e.g., interaction 4: caption about eating bee products, interaction 11: food safety event). While the candidate video is in the '美食' category (unlike previous food-related interactions in '三农' or '民生资讯'), the user's engagement with food topics in other categories suggests a pattern of interest. The presence of hashtags like #快手美食家 may align with their prior engagement with food-related hashtags (e.g., #美食 in interaction 4)."",
+  ""evidence_history_indices"": [4, 11]
+}",
+91,1,20,175399,20220408,1649382558799,自拍,UNKNOWN,#集结吧光合创作者 不不回粉丝自己和果果什么关系,0.0,7.478351458907127,0,0,True,0,0,True,1,0,0.5,0.35,overall_history,20,No previous video from the category '自拍' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not previously engaged with 自拍 category videos, and the caption's focus on creator relationships and hashtags does not align with their historical preferences (e.g., health, dance, fashion). Previous interactions with similar hashtags (e.g., #我的九寨, #网红穿搭) resulted in clicks but no long views, suggesting limited interest in content with similar structural elements."",
+  ""evidence_history_indices"": [6, 7, 14]
+}",
+94,1,20,535897,20220408,1649372397058,民生资讯,社会事件,丈夫民政局连通几十刀杀死妻子，还公然叫嚣 -想离婚就得死 （上）,0.0,8.264527186751366,0,1,False,0,0,True,0,0,0.0,0.0,same_category,2,The candidate belongs to the category '民生资讯'. The user clicked 0 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) with videos in the 民生资讯 / 社会事件 category in previous interactions (1, 3). The candidate video's category matches these non-engaged examples, and its caption about a violent social event may not align with the user's limited interest in similar content. Previous clicks occurred mainly in旅游, 自拍, and情感 categories, not民生资讯."",
+  ""evidence_history_indices"": [1, 3]
+}",
+98,1,20,1549571,20220408,1649384267151,明星娱乐,UNKNOWN,戚薇当年凭此歌一夜成名！被无数人用作手机铃声，你听过吗？ #音乐  #爱音乐爱快手,0.0,12.43631648272276,1,0,False,0,0,True,0,0,0.25,0.0,same_category,4,The candidate belongs to the category '明星娱乐'. The user clicked 1 of 4 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with '明星娱乐' content before (Interaction 8, 11, 16), showing mixed click behavior but consistently no long views in this category. Interaction 16 (明星娱乐) had a click=1 but long_view=0, suggesting a pattern of brief engagement with celebrity-related content. The candidate's music-related caption may align with Interaction 20 (music, click=1, long_view=0), reinforcing a tendency to click but not watch long."",
+  ""evidence_history_indices"": [8, 11, 16, 20]
+}",
+99,1,20,766269,20220408,1649404206021,民生资讯,社会事件,中国坚持疫情清零，国外取消限制躺平？ #疫情 #上海疫情 #国外解封,0.0,6.8822089321911335,1,1,True,1,1,True,1,1,1.0,1.0,same_category,2,The candidate belongs to the category '民生资讯'. The user clicked 2 of 2 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on民生资讯/social event videos (Interactions 6, 8, 9). The candidate video's pandemic-related theme aligns with their engagement with similar social event content (e.g., Interaction 6: #疫情, Interaction 8: #上海抗疫日记). Previous interactions show consistent positive behavior (click=1, long_view=1) for social event videos, even when captions include sensitive topics like疫情."",
+  ""evidence_history_indices"": [6, 8, 9]
+}",
+100,1,20,128259,20220408,1649377027134,颜值,颜值随拍,这是一首简单的小情歌.,0.0,8.811523418873549,0,0,True,0,0,True,0,0,0.3,0.1,overall_history,20,No previous video from the category '颜值' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown low engagement (click=0, long_view=0) across multiple categories including 生活, 美妆, 时尚, and 情感. The candidate video's category (颜值/颜值随拍) and caption ('简单的小情歌') do not align with previously clicked content (e.g., tech, fashion, or emotional topics). Even when the user clicked videos (e.g., Interaction 5, 19), long_view was rarely achieved unless the content was highly specific (e.g., tech reviews or car challenges)."",
+  ""evidence_history_indices"": [5, 19, 20]
+}",
+101,1,20,757710,20220408,1649372648004,时尚,穿搭,女人不必生的惊艳，但一定要活的精致，唯有美这件事情不可妥协 #女装 #衣服,0.0,10.047832652926445,0,0,True,0,0,True,0,0,0.35,0.3,overall_history,20,No previous video from the category '时尚' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown consistent engagement with fashion-related content. In similar categories like '美妆' (Interaction 3, 8), they did not click. While they clicked on health-related videos (Interactions 4, 10, 11), the candidate's '时尚' category lacks direct historical engagement. The caption's focus on '精致' and '美' may not align with their previous preferences, which leaned toward practical advice (health, relationships) rather than lifestyle aesthetics."",
+  ""evidence_history_indices"": [3, 4, 8]
+}",
+105,1,20,695327,20220408,1649374139315,二次元,二次元酷图,#家庭教育 #亲子教育 #父母教育 父母这样做，最后受伤的一定是孩子！,0.0,12.964834485203028,0,0,True,0,0,True,1,0,0.6,0.45,overall_history,20,No previous video from the category '二次元' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not engaged with videos in the '二次元' category before, and similar topics (e.g., 亲子/孕产 in Interaction 2, 情感 in Interaction 12) with non-entertaining captions resulted in no clicks or long views. The candidate's caption about parenting education lacks the humor or visual appeal seen in previously engaged videos (e.g., 喜剧 in Interaction 9)."",
+  ""evidence_history_indices"": [2, 12, 14]
+}",
+106,1,20,520998,20220408,1649395172575,影视综,电视剧,我们谁都无法替先被原谅，忘记历史就等于背叛。 @快手创作者中心(O40300138) @快手热点(O40300129) @快手影视创作者(O40300198) #快手创作者服务中心 #感谢快手官大大每次热门推送,0.0,10.16911118477583,1,0,False,1,0,False,1,1,1.0,1.0,same_category,3,The candidate belongs to the category '影视综'. The user clicked 3 of 3 previous videos in the same category and long-viewed 3 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views for videos in the '影视综 / 电视剧' category (Interactions 7, 14, 15). Despite the candidate video's caption being abstract, the category alignment with prior successful interactions suggests a high likelihood of engagement."",
+  ""evidence_history_indices"": [7, 14, 15]
+}",
+107,1,20,3148997,20220409,1649439649732,美食,美食探店,天津人为什么离不开天津 #暖春美食大赏 @快手美食(O40300058),0.0,13.70676301419735,1,0,False,1,0,False,1,1,0.75,0.5,same_category,8,The candidate belongs to the category '美食'. The user clicked 6 of 8 previous videos in the same category and long-viewed 4 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a consistent history of clicking and long-viewing 美食-related content (interactions 1, 5, 6, 20). Specifically, interaction 6 (美食探店, same category as the candidate) resulted in a click and long view, indicating strong engagement with this category. The caption's focus on regional food culture ('天津人为什么离不开天津') aligns with previous interests in localized food content (e.g., interaction 6's '三亚屯昌鸭' and interaction 20's '朝鲜族家常便饭')."",
+  ""evidence_history_indices"": [1, 6, 20]
+}",
+109,1,20,277944,20220408,1649380990571,游戏,多人在线战术竞技游戏（MOBA）,喜欢的话关注一下，谢谢 #游戏凡星计划 #王者荣耀  #集结吧光合作创作,0.0,9.17754277586937,0,1,False,0,1,False,0,0,0.0,0.0,same_category,2,The candidate belongs to the category '游戏'. The user clicked 0 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has shown no engagement with game-related content in their history (Interaction 11 and 19 in '游戏 / 吃鸡游戏' category both resulted in click=0 and long_view=0). While the candidate video is in a different game subcategory (MOBA), the lack of positive engagement with any game content suggests low likelihood of interaction. Additionally, the caption's focus on follower requests may lack the compelling content seen in previously engaged videos (e.g., social events, travel, or food tutorials)."",
+  ""evidence_history_indices"": [11, 19]
+}",
+110,1,20,810772,20220408,1649417871084,游戏,吃鸡游戏,打出dp就知道你是不是好孩子 #仙竹即使神 #和平精英 #游戏凡星计划,0.0,27.336273916065693,1,0,False,1,0,False,1,1,1.0,0.5,same_category,4,The candidate belongs to the category '游戏'. The user clicked 4 of 4 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos in the 游戏 / 吃鸡游戏 category (Interactions 13, 15, 16, 10, 15). The caption includes #和平精英, which appeared in Interaction 15 (long_view=1), suggesting familiarity with the game. While some similar videos had mixed long-view outcomes, the presence of a recognizable game hashtag and prior engagement with similar content supports a positive prediction."",
+  ""evidence_history_indices"": [13, 15, 16]
+}",
+111,1,20,1930446,20220408,1649355594950,民生资讯,社会事件,上海阳性母女到杭州的诡异细节详细梳理…#滞留杭州来福士人群核酸均为阴性 #上海阳性母女在杭州的行程细节 #快手主持人 @快手热点(O40300129) @快手粉条(O40300047) @快手主持人(O40300120),0.0,21.38865638151765,1,1,True,1,1,True,1,1,1.0,0.6666666666666666,same_category,3,The candidate belongs to the category '民生资讯'. The user clicked 3 of 3 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on民生资讯 videos (Interactions 7, 8, 15) and other categories like 生活泛拍 (Interaction 13) and 喜剧 (Interaction 19). The candidate video's category (民生资讯) aligns with previous interactions where the user engaged deeply (e.g., Interaction 7 and 8 had long_view=1)."",
+  ""evidence_history_indices"": [7, 8, 13, 15, 19]
+}",
+114,1,20,146767,20220408,1649391767605,影视综,UNKNOWN,那些出场自带BGM的明星：周润发出场全场沸腾，韩商言是真的上头#快手娱乐星熠计划  、#冬日影娱大作战,0.0,25.527199789881706,1,1,True,1,1,True,1,1,0.65,0.6,overall_history,20,No previous video from the category '影视综' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos with celebrity-related content (e.g., Interaction 14: 明星娱乐 / 娱乐八卦, click=1, long_view=1) and humor (e.g., Interaction 15: 短剧 / UNKNOWN, click=1, long_view=1). The candidate video's caption mentions celebrities (周润发, 韩商言) and BGMs, aligning with patterns that previously led to engagement. While the category (影视综) is new, the user's prior long-view behavior on similar entertainment content supports the prediction."",
+  ""evidence_history_indices"": [14, 15]
+}",
+115,1,20,489658,20220408,1649416990513,美食,美食探店,深圳首家罗森开业！大家竟然凌晨五点就去抢！太夸张了！！ #加定位得流量 #暖春美食大赏 #淦饭了淦饭了,0.0,25.976640939712524,1,1,True,1,1,True,1,1,0.75,0.8,overall_history,20,No previous video from the category '美食' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a strong history of clicking (1) and long viewing (1) across diverse categories like 游戏 / 动作角色扮演游戏（ARPG）, 时尚 / 婚嫁, and 影视综 / 电视剧. For example, Interactions 2, 3, 4, 7, 8, 11, 12, 16, 17, 18, and 20 all show click=1 and long_view=1, indicating a pattern of engagement with varied content. The candidate video's engaging caption about a new store and crowd behavior aligns with the user's tendency to interact with novelty-driven content, even in new categories like 美食 / 美食探店."",
+  ""evidence_history_indices"": [2, 3, 4, 7, 8, 11, 12, 16, 17, 18, 20]
+}",
+118,1,20,605025,20220408,1649380734921,运动,UNKNOWN,好多年没练了，今日给你们小露一手，记住 千万别传出去！ #万剑归宗 #是时候展示真正的剑术了,0.0,12.558485843241215,0,0,True,0,0,True,0,0,0.4,0.25,overall_history,20,No previous video from the category '运动' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated interest in the '运动' category and has historically not clicked or long-viewed videos in unrelated categories like '民生资讯' (Interaction 1), '影视综' (Interaction 4), and '健康' (Interaction 7) with similar engagement patterns."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+120,1,20,964602,20220408,1649369465605,影视综,电视剧,第1集丨出来混都要还 ##快手娱乐星熠计划第七期 #快手放映室 #我在快手追好剧 @快手热点(O40300129),0.0,25.955409325659275,1,1,True,1,1,True,1,1,0.8666666666666667,0.5333333333333333,same_category,15,The candidate belongs to the category '影视综'. The user clicked 13 of 15 previous videos in the same category and long-viewed 8 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking on '影视综 / 电视剧' videos (e.g., interactions 5, 16, 20) and achieving long views on similar content (e.g., interaction 5: 韩剧解说, interaction 16: 高分韩剧解说). The candidate video's caption includes trending hashtags (#快手娱乐星熠计划第七期) that align with previously clicked videos (interactions 6, 16, 17)."",
+  ""evidence_history_indices"": [5, 16, 20]
+}",
+121,1,20,882610,20220408,1649382678389,二次元,二次元真人秀,#偷偷藏不住广播剧,0.0,14.799859918653965,1,0,False,1,0,False,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '二次元'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views on videos in the '二次元' category (e.g., interaction 20: #叶罗丽精灵梦 with click=1 and long_view=1). The candidate video's caption includes a hashtag (#偷偷藏不住广播剧), similar to interaction 20's hashtag pattern, which aligns with the user's engagement preferences. Additionally, the user has consistently clicked on videos with interactive or community-related content (e.g., interaction 12: #原神 with click=1 and long_view=1)."",
+  ""evidence_history_indices"": [12, 20]
+}",
+123,1,20,163352,20220408,1649351234482,亲子,晒娃,摩擦嚯嚯向哥哥。挨揍了吧😂 #兄妹情深 #奶凶奶凶的小可爱 #有爱的兄妹俩日常生活,0.0,9.278969779610634,1,1,True,1,0,False,1,1,0.8,0.6,same_category,5,The candidate belongs to the category '亲子'. The user clicked 4 of 5 previous videos in the same category and long-viewed 3 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a strong history of clicking and long-viewing videos in the 亲子/晒娃 category (Interactions 1, 15, 20). The caption's playful tone ('摩擦嚯嚯向哥哥。挨揍了吧😂') aligns with previous successful 亲子 videos with humor (Interaction 1: '我就去洗了个脸...'). While Interaction 16 shows a 亲子 video with click=1 but long_view=0, the majority of 亲子 interactions (1, 15, 20) achieved long_view=1, suggesting a higher likelihood of long-view engagement here."",
+  ""evidence_history_indices"": [1, 15, 20]
+}",
+127,1,20,307654,20220408,1649420895365,明星娱乐,娱乐八卦,我羡慕了 羡了 慕了  #黄子韬 #全世界最好的黄子韬,0.0,9.162007186561823,1,1,True,1,1,True,1,1,1.0,1.0,same_category,2,The candidate belongs to the category '明星娱乐'. The user clicked 2 of 2 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has previously clicked and achieved long views on similar '明星娱乐 / 娱乐八卦' videos (Interaction 10, 15). The caption's mention of 黄子韬 aligns with prior engagement patterns in this category, suggesting a high likelihood of both click and long view."",
+  ""evidence_history_indices"": [10, 15]
+}",
+129,1,20,1180050,20220408,1649382662821,运动,钓鱼,谢谢大家支持与关注 #钓鱼 #户外钓鱼 #钓鱼人,0.0,10.98938188329339,0,1,False,0,1,False,1,0,0.55,0.45,overall_history,20,No previous video from the category '运动' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown engagement with the 运动 / 钓鱼 category in their history. Previous interactions with unrelated categories (e.g., 科学与法律, 情感) with captions containing hashtags and practical content resulted in click=0 and long_view=0 (Interactions 1, 5, 7). Additionally, the user’s only clicks on similar categories like 影视综 / 电视剧 occurred with captions containing entertainment-focused hashtags (#中视频影视混剪计划, #快手娱乐星熠计划), which differ from the candidate’s fishing-themed caption. The lack of prior interaction with 运动 / 钓鱼 and the absence of engagement patterns supporting this category further justify the prediction."",
+  ""evidence_history_indices"": [1, 5, 7]
+}",
+130,1,20,604918,20220408,1649398482668,舞蹈,舞蹈日常,#用快影上热门 #集合吧光合创作者  爱生活，爱自己🔥,0.0,6.283623065799475,0,1,False,0,0,True,0,0,0.25,0.0,same_category,4,The candidate belongs to the category '舞蹈'. The user clicked 1 of 4 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown 0 clicks and 0 long views across multiple dance category videos (interactions 2, 3, 11, 15) with similar hashtags like #集合吧光合创作者. Even when interacting with other categories (e.g., interaction 8:影视综, interaction 16:颜值), the user only achieved 1 click but never a long view. The candidate video's dance category and hashtag pattern align with previous non-engagement patterns."",
+  ""evidence_history_indices"": [2, 3, 11, 15, 16]
+}",
+131,1,20,657973,20220409,1649490436753,情感,情感关系,我们值得 我们愿意 然后在一起一年又一年,0.0,14.375350397080183,1,0,False,0,0,True,0,0,0.4,0.0,same_category,5,The candidate belongs to the category '情感'. The user clicked 2 of 5 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on similar emotional content (Interactions 13 and 20) but did not achieve long views in those instances."",
+  ""evidence_history_indices"": [13, 20]
+}",
+132,1,20,4099155,20220408,1649417477255,自拍,UNKNOWN,下班回家，平平淡淡才是真！,0.0,7.70476046949625,0,0,True,0,0,True,1,0,0.5,0.0,same_category,2,The candidate belongs to the category '自拍'. The user clicked 1 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) with previous videos in the '自拍' category (Interaction 7, 18) and similar captions about mundane daily life (Interaction 12, 13). Even when clicking on self-published content (Interaction 18), they never achieved a long view. The caption's generic tone ('平平淡淡才是真') aligns with other unengaged videos in the '生活泛拍' and '自拍' categories."",
+  ""evidence_history_indices"": [7, 12, 18]
+}",
+133,1,20,191096,20220408,1649379084723,房产家居,建筑建造,#大颗粒混凝土地泵 #二次结构柱泵 #混凝土泵车30型混凝土输送泵 @快手光合作者助手(O40300118)  @快手热点(O40300129),0.0,6.0293057188391685,0,0,True,0,0,True,0,0,0.0,0.0,same_category,3,The candidate belongs to the category '房产家居'. The user clicked 0 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has interacted with 3 videos in the 房产家居 category (Interactions 1, 2, 14), all resulting in click=0 and long_view=0. The candidate video's caption about concrete construction aligns with these previous unengaged interactions, suggesting continued disinterest in this category."",
+  ""evidence_history_indices"": [1, 2, 14]
+}",
+134,1,20,156479,20220409,1649461353614,明星娱乐,名人明星,我妹说：哥哥开车太帅了！既然这么帅！就天天送我上学吧….. @快手光合作者助手(O40300118) #邓泽鸣 #兄妹 #我的小尾巴 2,0.0,17.827427957206964,1,1,True,1,1,True,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '明星娱乐'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has previously clicked and long-viewed videos in the '明星娱乐' category (Interaction 3) and similar short-drama formats (Interaction 19). The candidate video's caption about a sibling relationship aligns with the user's engagement with family-themed content (Interaction 19) and celebrity-related stories (Interaction 3)."",
+  ""evidence_history_indices"": [3, 19]
+}",
+135,1,20,3271983,20220408,1649396763363,舞蹈,UNKNOWN,#swaggirl,0.0,8.840538199990988,0,0,True,0,0,True,0,0,0.0,0.0,same_category,1,The candidate belongs to the category '舞蹈'. The user clicked 0 of 1 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not clicked on dance-related content in the past (Interaction 13: Category 舞蹈 / UNKNOWN, Click: 0). Additionally, videos with minimal descriptive captions (e.g., Interaction 1: Caption '你都好意思撒谎了 我怎么好意思不信', Click: 0) and non-entertainment categories (e.g., Interaction 8: Category 民生资讯 / 社会事件, Click: 0) also show low click rates. The candidate video's caption (#swaggirl) lacks specific context, similar to low-engagement entries in the history."",
+  ""evidence_history_indices"": [1, 8, 13]
+}",
+136,1,20,130117,20220408,1649392364725,影视综,电视剧,富二代装穷小子被女友看不起，不料转身却被女富婆看上，从此走向人生巅峰 #我叫赵甲第 #我叫赵甲第定档 #我叫赵甲第专治各种不服,0.0,26.74538041651249,1,1,True,1,0,False,1,0,0.5,0.0,same_category,2,The candidate belongs to the category '影视综'. The user clicked 1 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing videos with humorous or relatable content (Interaction 1: 搞笑短剧 with long_view=1; Interaction 8: 明星娱乐 with long_view=1). The candidate video's caption about a comedic twist (富二代装穷) aligns with their preference for engaging, humorous scenarios. Additionally, the user clicked on other影视综 videos (Interaction 3, 8, 12) despite mixed long-view outcomes, suggesting a likelihood of clicking here."",
+  ""evidence_history_indices"": [1, 8, 12]
+}",
+137,1,20,350091,20220408,1649412903879,舞蹈,舞蹈日常,爱了爱了，你终于来了#春晓 #春晓日常,0.0,10.149242497980595,1,0,False,0,0,True,1,0,1.0,0.0,same_category,1,The candidate belongs to the category '舞蹈'. The user clicked 1 of 1 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on dance-related videos (Interaction 13: Category 舞蹈 / 舞蹈日常, Caption '小鸡恰恰舞挑战') but not achieving long views for similar content. The candidate video's caption ('爱了爱了，你终于来了') mirrors the enthusiastic tone of Interaction 13's caption, which previously resulted in a click without a long view."",
+  ""evidence_history_indices"": [13]
+}",
+138,1,20,64055,20220408,1649366033625,时政资讯,国际时政,俄专家建议俄罗斯民众将部分存款换为人民币#海峡新干线  #海峡视频  #俄罗斯,0.0,9.382157508283854,0,1,False,0,1,False,1,0,0.6,0.4,overall_history,20,No previous video from the category '时政资讯' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated interest in 时政资讯 / 国际时政 content based on their history. While they clicked on 民生资讯 / 社会事件 (Interactions 1, 13, 14, 16) and showed long-view behavior for some social-event videos, they did not click on 军事 / 军事冲突 (Interaction 8) despite a long view. The candidate video's category (时政资讯) is distinct from the 民生资讯 they engaged with, and no prior interaction with similar political content exists in their history."",
+  ""evidence_history_indices"": [1, 8, 13, 14, 16]
+}",
+140,1,20,1774952,20220410,1649579959051,人文,历史,#这是我家的老房子 #老房子拆迁了  #从小长大的地方,0.0,4.379899945110083,0,0,True,0,0,True,0,0,0.05,0.0,overall_history,20,No previous video from the category '人文' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) across all previous interactions, including captions about personal reflections (Interaction 12), news events (Interaction 7), and music (Interaction 1). The candidate video's caption about a personal historical memory does not align with any previously engaged category or content type."",
+  ""evidence_history_indices"": [1, 7, 12]
+}",
+144,1,20,36720,20220408,1649349900279,影视综,电视剧,结婚后的感情真的会消失吗？妻子为了追求刺激，整日寻找知己,0.0,20.791585717350245,1,1,True,1,1,True,1,1,0.7777777777777778,0.5,same_category,18,The candidate belongs to the category '影视综'. The user clicked 14 of 18 previous videos in the same category and long-viewed 9 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a consistent pattern of clicking on 影视综 / 电视剧 videos (Interactions 1, 2, 3, 6, 7, 8, 9, 11, 13, 14, 17, 18, 20). The candidate video's caption about marital drama aligns with previous long-view interactions (e.g., Interaction 1: spy thriller with long_view=1; Interaction 9: marital conflict with long_view=1; Interaction 17: dual-life drama with long_view=1)."",
+  ""evidence_history_indices"": [1, 9, 17]
+}",
+145,1,20,470459,20220408,1649373358981,军事,军事装备,#集结吧光合创作者 问题不断的阿帕奇为何还能成为世界第一武装直升机？ #国之重器 #大国重器,0.0,8.626524522900581,1,1,True,1,0,False,1,1,1.0,1.0,same_category,1,The candidate belongs to the category '军事'. The user clicked 1 of 1 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and long-viewing military-related content (Interaction 3) and social event content (Interactions 2, 7, 13, 15). The candidate video's military category aligns with their prior engagement in Interaction 3, where they clicked and long-viewed a military equipment video."",
+  ""evidence_history_indices"": [3]
+}",
+147,1,20,1298629,20220408,1649423202377,民生资讯,社会事件,4月6日，深圳疫情防控新闻发布会：深圳学生4月8日起陆续返校！返校两周内，除高三初三年级，其他年级不得组织任何形式的考试。 #疫情,0.0,20.020161472260952,1,0,False,0,0,True,1,0,0.6,0.45,overall_history,20,No previous video from the category '民生资讯' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has a history of clicking on education-related content (Interaction 16) and travel-related content (Interaction 7), suggesting they may engage with informative or event-based videos. However, they did not long-view the travel video (Interaction 7) despite clicking, indicating that factual or news-like content may not sustain their attention for long views."",
+  ""evidence_history_indices"": [7, 16]
+}",
+151,1,20,508178,20220408,1649346730682,艺术,传统技艺,桃木发簪 愿未来长发及腰的女朋友 以后邪魔不侵 金可买银可买 唯独此物金银不可买 亲手打造的桃木簪寓意平平安安 顺风顺水 #纯手工桃木发簪 #桃木发簪,0.0,7.860753294080496,0,0,True,0,0,True,0,0,0.2,0.05,overall_history,20,No previous video from the category '艺术' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not clicked on any videos in the 艺术 / 传统技艺 category, and their previous clicks (interactions 1, 2, 10, 18) were on unrelated categories like 教育, 喜剧, 旅游, and 时政资讯. The only long_view=1 occurred for a political news video (interaction 18), but there is no evidence of engagement with traditional craft content."",
+  ""evidence_history_indices"": [1, 2, 10, 18]
+}",
+153,1,20,817398,20220408,1649393681719,短剧,家庭短剧,养女报恩，替妹妹出嫁，没想到母亲竟然临时反悔！ #正能量 #婚礼 #抽绳垃圾袋,0.0,26.175470922142267,1,0,False,0,0,True,0,0,0.4,0.25,overall_history,20,No previous video from the category '短剧' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on similar categories like '影视综/电视剧' (Interaction 8, 20) and '情感/情感关系' (Interaction 5), which align with the candidate's family drama theme. However, the candidate's caption includes less emotionally engaging elements (e.g., '抽绳垃圾袋') compared to previous long-viewed videos (e.g., Interaction 2, 17). The user also did not long view similar categories in some cases (Interaction 13, 14)."",
+  ""evidence_history_indices"": [5, 8, 17, 20]
+}",
+155,1,20,1858130,20220408,1649401994441,情感,情感关系,#本视频纯属娱乐谢谢观赏 #纯属娱乐视频效果 #热爱快手感谢官方我要上热门本视频纯属娱乐为主 拍视频纯属娱乐  黑粉 喷子绕行  高兴你就留下脚印  不高兴请你走开 @ @快手热点(O40300129) @快手管理员(O40300143) @快手娱乐(O40300112),0.0,7.958444610238075,0,0,True,0,0,True,0,0,0.2,0.2,overall_history,20,No previous video from the category '情感' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated engagement with the '情感 / 情感关系' category in their history. Previous interactions with similar categories (e.g., 人文 / 历史, 民生资讯 / 社会事件) only resulted in clicks/long views when the content had specific, engaging themes (e.g., historical events, social anecdotes). The candidate video's caption is generic and repetitive, lacking the specific hooks (e.g., '#历史故事', '#社会百态') that previously drove engagement. Additionally, the user has consistently ignored videos with vague or overly promotional captions (e.g., Interaction 2, 3, 4, 7, 12-18)."",
+  ""evidence_history_indices"": [1, 5, 19]
+}",
+157,1,20,346309,20220408,1649377108616,军事,军事装备,美国提供乌军100架自杀无人机：能炸坦克 可滞空40分钟,0.0,9.1752172075212,0,1,False,0,1,False,0,0,0.4,0.25,overall_history,20,No previous video from the category '军事' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not demonstrated consistent engagement with military-related content, and their interaction history shows mixed responses to similar categories (e.g.,民生资讯, 游戏). For example, Interaction 1 (民生资讯, click=1, long_view=0) and Interaction 4 (民生资讯, click=0, long_view=0) indicate inconsistent engagement with social/event-based content. Additionally, the user only long-viewed videos in categories like 游戏 (Interaction 2) and 情感 (Interaction 9), which are unrelated to military content."",
+  ""evidence_history_indices"": [1, 4, 7]
+}",
+159,1,20,440645,20220408,1649391522677,民生资讯,社会事件,白衣天使加油，中国加油。,0.0,13.273817922919989,1,1,True,1,0,False,1,1,1.0,0.75,same_category,4,The candidate belongs to the category '民生资讯'. The user clicked 4 of 4 previous videos in the same category and long-viewed 3 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a consistent history of clicking (1) and long-viewing (1) videos in the '民生资讯 / 社会事件' category (Interactions 2, 4, 9). The caption '白衣天使加油，中国加油' aligns with previous social-event content (e.g., pandemic updates, medical team arrivals) that received long views. While Interaction 15 had a different caption and long_view=0, the current caption's emotional tone matches other long-viewed social-event videos."",
+  ""evidence_history_indices"": [2, 4, 9]
+}",
+161,1,20,417663,20220408,1649382584963,自拍,UNKNOWN,该怎么告诉你爱要及时.,0.0,16.466944366693497,1,0,False,0,0,True,0,0,0.2857142857142857,0.14285714285714285,same_category,7,The candidate belongs to the category '自拍'. The user clicked 2 of 7 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has clicked on self-portrait (自拍) videos with emotional captions (e.g., Interaction 19: '所以 被爱的前提是漂亮吗？' with click=1, long_view=0) and romantic themes (Interaction 13: 情感 category, caption about unspoken feelings, click=1, long_view=0). However, long_view=1 only occurred once for 自拍 (Interaction 9) with a different caption style ('遇见了思瑶...'), suggesting emotional captions may drive clicks but not sustained engagement."",
+  ""evidence_history_indices"": [13, 19]
+}",
+162,1,20,199669,20220408,1649419287652,时尚,穿搭,#牛仔裤工厂 #2022春季男士牛仔裤新款 #高品质牛仔裤 @快手创作者中心(O40300138) @快手卖货助手(O40300015) @快手时尚(O40300089),0.0,22.933841209858656,1,1,True,0,0,True,0,0,0.3333333333333333,0.0,same_category,3,The candidate belongs to the category '时尚'. The user clicked 1 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has previously clicked on fashion videos (Interaction 1) but did not long-view them, suggesting a pattern of initial interest without deep engagement. The candidate video's product-focused caption (e.g., #牛仔裤工厂) aligns with Interaction 1's commercial tone, which resulted in a click but no long-view. Other fashion interactions (e.g., Interaction 11) show inconsistent click behavior, but the presence of hashtags and product emphasis in the candidate video mirrors Interaction 1's structure, reinforcing the likelihood of a click without long-view."",
+  ""evidence_history_indices"": [1, 11]
+}",
+163,1,20,3413892,20220408,1649404646687,明星娱乐,娱乐八卦,#明星娱乐圈 吴云飞，1984年4月3日出生于辽宁省沈阳市，中国内地影视男演员。 #吴云飞 影迷,0.0,5.914837367832661,0,0,True,0,0,True,0,0,0.0,0.0,same_category,1,The candidate belongs to the category '明星娱乐'. The user clicked 0 of 1 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no engagement (click=0, long_view=0) across all previous interactions, including similar categories like '明星娱乐' (Interaction 2) and other categories like '情感' (Interaction 6) and '美食' (Interaction 14). The candidate video's category ('明星娱乐') and caption (celebrity information) align with previous unengaged interactions, reinforcing the pattern of no clicks or long views."",
+  ""evidence_history_indices"": [2, 6, 14]
+}",
+164,1,20,147881,20220408,1649421883952,明星娱乐,娱乐八卦,#丁程鑫大一期末考试汇演  男大学生的快乐生活,0.0,9.76849576830864,0,1,False,0,1,False,0,0,0.125,0.0,same_category,8,The candidate belongs to the category '明星娱乐'. The user clicked 1 of 8 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown no interest in '明星娱乐' category videos (Interactions 1, 6, 8, 15) with similar captions involving celebrities (e.g., 丁程鑫), all resulting in 0 clicks and 0 long views. Only one '明星娱乐' interaction (Interaction 17) had a click, but it was for a different caption type (fan updates) and still no long view."",
+  ""evidence_history_indices"": [1, 6, 8, 15]
+}",
+166,1,20,645548,20220408,1649352688286,美食,美食吃播,奶奶非要用爆炸盐炒菜，怎么劝都劝不住，知道真相后会怎样？,0.0,14.15423621609807,1,1,True,0,1,False,1,0,0.5,0.0,same_category,2,The candidate belongs to the category '美食'. The user clicked 1 of 2 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user clicked on a similar food-related video (Interaction 17) but did not achieve a long view, suggesting they may engage with this candidate video (美食 / 美食吃播) but not watch it long enough. The caption's focus on unconventional cooking methods (e.g., '爆炸盐炒菜') aligns with their prior interest in niche food content (Interaction 17), but the lack of long-view history for food videos indicates limited sustained engagement in this category."",
+  ""evidence_history_indices"": [17]
+}",
+167,1,20,529117,20220408,1649424638159,高新数码,科技数码产品,兄弟们，这电脑79开到的，现在给我发错了。我该怎么办  #潮开箱 @潮开箱APP(O2179735301),0.0,11.858534846454859,0,1,False,0,1,False,1,1,0.7,0.55,overall_history,20,No previous video from the category '高新数码' was found. The baseline used all 20 history interactions.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has not shown interest in the 高新数码 category before, and similar captions about problem-focused content (e.g., Interaction 7: serious social commentary, Interaction 2: humorous but non-engaging game caption) resulted in no clicks. Additionally, the candidate's caption lacks the engaging elements (emojis, clear value proposition) present in previously clicked videos (e.g., Interaction 1: game strategy, Interaction 14: humorous self-deprecating caption)."",
+  ""evidence_history_indices"": [2, 7, 13]
+}",
+168,1,20,661341,20220408,1649380107749,游戏,吃鸡游戏,你们不要逼我啊！ #和平精英  #鉴定,0.0,8.484004959464073,1,1,True,1,1,True,1,1,1.0,1.0,same_category,2,The candidate belongs to the category '游戏'. The user clicked 2 of 2 previous videos in the same category and long-viewed 2 of them.,"{
+  ""predicted_click"": 1,
+  ""predicted_long_view"": 1,
+  ""reason"": ""The user has a history of clicking and achieving long views for game-related content (interactions 16, 17) and comedy/humorous content (interaction 20). The candidate video's category (吃鸡游戏) matches previous game interactions with positive engagement, and the caption's tone (plea/humor) aligns with content the user has previously long-viewed."",
+  ""evidence_history_indices"": [16, 17, 20]
+}",
+172,1,20,1295414,20220408,1649402499181,旅游,UNKNOWN,大姐胆子不小 #神奇特效在快手 #网红滑梯 #玩水的小姐姐,0.0,7.90274753049016,0,0,True,0,0,True,1,1,0.5,0.5,same_category,2,The candidate belongs to the category '旅游'. The user clicked 1 of 2 previous videos in the same category and long-viewed 1 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has shown inconsistent engagement with travel-related content (Interaction 5, 7, 10). While they clicked and long-viewed a travel video about a historical site (Interaction 10), they did not engage with other travel videos (Interaction 5, 7). The candidate video's caption about a water slide and special effects does not align with the user's previous long-viewed travel content, which focused on cultural/heritage themes rather than recreational activities."",
+  ""evidence_history_indices"": [5, 7, 10]
+}",
+175,1,20,70786,20220408,1649377957014,自拍,UNKNOWN,生活教你说再见  你愿意的叫告别  不愿意的  叫成长.,0.0,6.183116693049669,0,0,True,0,0,True,0,0,0.0,0.0,same_category,3,The candidate belongs to the category '自拍'. The user clicked 0 of 3 previous videos in the same category and long-viewed 0 of them.,"{
+  ""predicted_click"": 0,
+  ""predicted_long_view"": 0,
+  ""reason"": ""The user has consistently shown 0 clicks and 0 long views for videos in the '自拍 / UNKNOWN' category (interactions 2, 3, 5, 10, 13, 17). The caption's emotional tone aligns with previous unengaged 自拍 content (e.g., interaction 3: '我记得花香 便对的起那段时光'). The only prior clicks (interactions 9, 11) occurred in 颜值/时尚 categories, not 自拍."",
+  ""evidence_history_indices"": [2, 3, 5, 10, 13, 17]
+}",

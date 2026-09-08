@@ -1,0 +1,19 @@
+user_id,candidate_number,history_length,candidate_video_id,candidate_date,candidate_time_ms,first_level_category,second_level_category,caption,temperature,predicted_click,actual_click,click_correct,predicted_long_view,actual_long_view,long_view_correct,model_response,error
+2,1,20,2511564,20220408,1649380272337,美食,UNKNOWN,#怀旧美食  #8090经典怀旧  #怀旧零食,0.0,0,1,False,0,1,False,"click: 0
+long_view: 0",
+2,2,20,2611077,20220408,1649380272337,运动,球类运动,“ 不可能让人打你 听见没 ” #野球帝 #野球帝courtman @快手热点(O40300129),0.0,1,1,True,1,1,True,"click: 1
+long_view: 1",
+2,3,20,2921079,20220408,1649380272337,民生资讯,社会事件,女子偶遇一男生路边打太极 网友：少年该有的模样,0.0,0,1,False,0,1,False,"click: 0
+long_view: 0",
+3,1,20,14204,20220408,1649405293041,影视综,电视剧,顺德是脸像她，云禾是性格像她，宁溪语有重要的事没有完成在云禾的梦里找她，最后将仙师了结#恰似故人归 #春日追剧计划单 #快手娱乐星熠计划第七期,0.0,1,0,False,1,0,False,"click: 1
+long_view: 1",
+3,2,20,168617,20220408,1649405293041,民生资讯,社会事件,花钱来新东方烹饪到底为了啥！学员反映：老师不教课，没事就唠嗑，学员一尝面：这也太难吃了！,0.0,1,0,False,1,0,False,"click: 1
+long_view: 1",
+3,3,20,634783,20220408,1649405293041,民生资讯,社会事件,风投女王也要求购食物，叮咚有望迎来转机？ #我在快手读人间 #财富密码在人间 #叮咚买菜,0.0,1,0,False,1,0,False,"click: 1
+long_view: 1",
+4,1,20,3864167,20220408,1649399037328,音乐,UNKNOWN,好听 #音乐 #小霞传媒,0.0,1,1,True,0,0,True,"click: 1
+long_view: 0",
+4,2,20,2643694,20220408,1649399039998,生活,国内生活,一家十几口人第一次在外面烧这么多洋芋用酸萝卜丝加外婆菜下着吃你跟我抢的汤都喝不剩太爽口了... #贫困山区 #外婆菜 #美食,0.0,1,1,True,0,1,False,"click: 1
+long_view: 0",
+4,3,20,1411702,20220408,1649399051783,民生资讯,社会事件,徐往子派出所#警情通报 #辽宁好网民抗疫在行动 #辽阳好网民抗疫在行动,0.0,1,1,True,1,1,True,"click: 1
+long_view: 1",

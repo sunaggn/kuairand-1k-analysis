@@ -1,5 +1,32 @@
-.ipynb_checkpoints/
+# Python
 __pycache__/
-*.csv
-*.zip
-*.tar.gz
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments / secrets
+.env
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp
+
+# Raw datasets
+data/
+dataset/
+datasets/
+raw_data/
+
+# Large model files
+*.gguf
+*.pt
+*.pth
+*.safetensors
